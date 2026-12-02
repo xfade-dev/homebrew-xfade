@@ -6,19 +6,19 @@ class Xfade < Formula
   # This formula belongs to the standalone tap repo homebrew-xfade; url/sha256 are updated after each release.
   on_macos do
     on_arm do
-      url "https://github.com/xfade-dev/xfade/releases/download/v0.18.0/xfade-aarch64-apple-darwin.tar.gz"
-      sha256 "745dfbf35998045057aef15ded9ce59f38e0c5d1a05265260214909f1474eb75"
+      url "https://github.com/xfade-dev/xfade/releases/download/v0.18.1/xfade-aarch64-apple-darwin.tar.gz"
+      sha256 "ea79f6c7a43289934b96a110050bc251cf351c7050b8e84a3a5749efd3e2335c"
     end
     on_intel do
-      url "https://github.com/xfade-dev/xfade/releases/download/v0.18.0/xfade-x86_64-apple-darwin.tar.gz"
-      sha256 "3b5a6f4546557275adf8fb2d9647dda7a090e56a18ded3dca6798a91b4160be9"
+      url "https://github.com/xfade-dev/xfade/releases/download/v0.18.1/xfade-x86_64-apple-darwin.tar.gz"
+      sha256 "24a6503a2ce67e134174bf60824ff3c2f4d73d3aa3e4d439bf94dd951807e356"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/xfade-dev/xfade/releases/download/v0.18.0/xfade-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2367137cadfda908e5ef9f3e194b40ae77c2fcb7e68938ed9b8eaf049b5b55d8"
+      url "https://github.com/xfade-dev/xfade/releases/download/v0.18.1/xfade-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "00df7fd14cf2f2ae6f1212978b7eb5c8404aadb236030c58986ad20e1ec8612f"
     end
   end
 
